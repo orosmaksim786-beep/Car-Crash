@@ -1,0 +1,6 @@
+{
+  "name": "Car Crash Lab 3D",
+  "description": "Динамичный 3D-симулятор краш-тестов автомобилей в неоновом стиле лаборатории FLUX с деформацией кузова, отлетающими деталями, замедлением времени и гаражом.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
